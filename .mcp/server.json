@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "description": "MCP Server with GPT and Gemini AI Model Integration. Supports conversational AI, code generation, text analysis, and image vision capabilities.",
+  "name": "io.github.dbwls38/mcp-ai-server",
+  "version": "0.1.0-beta",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "identifier": "SampleMcpServer",
+      "version": "0.1.0-beta",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [],
+      "environmentVariables": [
+        {
+          "name": "OPENAI_API_KEY",
+          "description": "OpenAI API key for GPT model access"
+        },
+        {
+          "name": "GEMINI_API_KEY",
+          "description": "Google Gemini API key for Gemini model access"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/dbwls38/mcp-ai-server",
+    "source": "github"
+  }
+}
